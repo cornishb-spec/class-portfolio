@@ -130,7 +130,7 @@ Do not change my HTML. */
     border-left: 4px solid var(--medium-blue);
     display: grid;
     grid-template-columns: 1fr;
-    gap: 20px
+    gap: 20px;
 }
 
 #projects h2 {
