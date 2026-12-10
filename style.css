@@ -232,3 +232,10 @@ body.dark-mode {
 #theme-toggle:hover {
     background-color: var(--dark-blue);
 }
+
+/* Keyboard Accessibility */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 4px;
+}
