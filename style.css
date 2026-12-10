@@ -139,9 +139,23 @@ Do not change my HTML. */
 
 article {
     background-color: var(--light-blue);
-    padding: 15px;
+    padding: 20px;
     margin-bottom: 15px;
     border-radius: 8px;
+    border: 1px solid var(--medium-blue);
+}
+
+article h3 {
+    margin-top: 0;
+}
+
+article h4 {
+    color: var(--blue);
+    margin-bottom: 5px;
+}
+
+article ul {
+    padding-left: 20px;
 }
 
 /* Skills Section */
