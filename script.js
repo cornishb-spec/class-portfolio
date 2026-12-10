@@ -5,8 +5,10 @@ themeToggle.addEventListener("click", function() {
 
     if (document.body.classList.contains("dark-mode")) {
         themeToggle.textContent = "Light Mode";
+        themeToggle.setAttribute("aria-pressed", "true");
     } else {
         themeToggle.textContent = "Dark Mode";
+        themeToggle.setAttribute("aria-pressed", "false");
     }
 });
 
