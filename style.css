@@ -239,3 +239,11 @@ button:focus-visible {
     outline: 3px solid var(--blue);
     outline-offset: 4px;
 }
+
+/* Project Images */
+article img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
