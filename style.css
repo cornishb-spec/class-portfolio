@@ -77,6 +77,7 @@ section {
     padding: 30px;
     margin-bottom: 25px;
     border-radius: 12px;
+    border: 1px solid var(--medium-blue);
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
 
@@ -113,11 +114,6 @@ a:hover {
     color: var(--dark-blue);
 }
 
-/* About Section */
-#about {
-    border-left: 4px solid var(--blue);
-}
-
 /* Ai Prompt:
 Update only my style.css file.
 USe CSS Grid for my projects section.
@@ -127,7 +123,6 @@ Do not change my HTML. */
 
 /* Projects Section */
 #projects {
-    border-left: 4px solid var(--medium-blue);
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
@@ -159,10 +154,6 @@ article ul {
 }
 
 /* Skills Section */
-#skills {
-    border-left: 4px solid var(--blue);
-}
-
 #skills ul {
     padding-left: 25px;
 }
@@ -172,10 +163,6 @@ article ul {
 }
 
 /* Contact Section */
-#contact {
-    border-left: 4px solid var(--medium-blue);
-}
-
 address {
     font-style: normal;
 }
