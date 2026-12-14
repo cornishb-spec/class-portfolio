@@ -18,6 +18,3 @@ I made this website for my MI 349 class at Michigan State University. My portfol
 
 ## What I Learned
 Throughout this project, I learned how to build and design my own website. I also learned how to make a website more accessible, interactive, and easy to navigate.
-
-## Website
-Netlify link coming soon.
